@@ -15,7 +15,6 @@ public class AccountsController : ControllerBase
     {
         _accountService = accountService;
     }
-
     [HttpGet("me")]
     public async Task<IActionResult> GetMyAccount()
     {
