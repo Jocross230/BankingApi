@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.Mvc;
 using System.Security.Claims;
 
 namespace BankingApi.Controllers;
+
 [ApiController]
 [Route("api/[controller]")]
 [Authorize]
